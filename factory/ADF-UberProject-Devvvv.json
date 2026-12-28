@@ -1,0 +1,16 @@
+{
+	"name": "ADF-UberProject-Devvvv",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a565e73b-65a8-4128-9ee5-fb55922e44ae",
+		"tenantId": "de21d9ff-ec44-4b87-8274-15ede9d914be"
+	}
+}
